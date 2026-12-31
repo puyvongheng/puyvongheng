@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:090d16,45:7c3aed,100:06b6d4&height=180&section=header&text=PUY%20VONG%20HENG&fontSize=38&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=Full-Stack%20Web%20%E2%80%A2%20Mobile%20%26%20Desktop%20Apps%20%E2%80%A2%202D%20Animation%20%26%20Tools&descAlignY=65&descSize=15" alt="Puy Vong Heng Banner" />
+
 
   <br/>
 

@@ -1,21 +1,24 @@
-<div align="center"> <!-- Typing SVG Header --> <a href="https://github.com/puyvongheng"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Puyvong+Heng;Android+%26+Mobile+App+Developer;Open-Source+Enthusiast+%F0%9F%9A%80;Always+Learning+%26+Building" alt="Typing SVG" /> </a>
+<div align="center">
 
-<p align="center"> <strong>Building modern apps, exploring new tech, and turning ideas into code.</strong> </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=170&section=header&text=Puy%20Vong%20Heng%20(%E1%9E%96%E1%9E%BB%E1%9E%99%20%E1%9E%9C%E1%9E%84%E1%9F%8D%E1%9E%9F%20%E1%9E%A0%E1%9F%81%E1%9E%84)&fontSize=30&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Web%2C%20Mobile%20%26%20Desktop%20Developer%20%7C%20Cambodia&descAlignY=68&descSize=15" alt="Header Banner" />
 
+  <br/>
 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Laravel+%2B+Vue.js+%2B+Inertia.js+%2B+Ant+Design+Vue;Flutter+%26+Python+(PyQt6)+App+Builder;UI%2FUX%2C+2D+Animation+%26+Workflow+Automation" alt="Typing SVG" />
+  </a>
 
-<!-- Profile Badges --> <p align="center"> <img src="https://komarev.com/ghpvc/?username=puyvongheng&label=Profile%20views&color=0e75b6&style=flat-square" alt="puyvongheng" /> <img src="https://img.shields.io/github/followers/puyvongheng?label=Followers&style=flat-square&color=58A6FF" alt="Followers" /> </p> </div>
+  <br/><br/>
 
+  <a href="https://t.me/puyvongheng">
+    <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://puyvongheng.pebblyclef3.chatgpt.site/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=puyvongheng&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 
-  <p>
-    <a href="https://t.me/puyvongheng">
-      <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-    </a>
-    <a href="https://puyvongheng.pebblyclef3.chatgpt.site/">
-      <img src="https://img.shields.io/badge/Portfolio-Website-10A37F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="contact" />
-    </a>
-  </p>
-  
+</div>
 👨‍💻 About Me
 
 👋 Hello! I'm Puyvong Heng (@puyvongheng).

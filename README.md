@@ -6,6 +6,16 @@
 
 <!-- Profile Badges --> <p align="center"> <img src="https://komarev.com/ghpvc/?username=puyvongheng&label=Profile%20views&color=0e75b6&style=flat-square" alt="puyvongheng" /> <img src="https://img.shields.io/github/followers/puyvongheng?label=Followers&style=flat-square&color=58A6FF" alt="Followers" /> </p> </div>
 
+
+  <p>
+    <a href="https://t.me/puyvongheng">
+      <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    </a>
+    <a href="https://puyvongheng.pebblyclef3.chatgpt.site/">
+      <img src="https://img.shields.io/badge/Portfolio-Website-10A37F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
+    </a>
+  </p>
+  
 👨‍💻 About Me
 
 👋 Hello! I'm Puyvong Heng (@puyvongheng).

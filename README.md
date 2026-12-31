@@ -1,16 +1,8 @@
 <div align="center"> <!-- Typing SVG Header --> <a href="https://github.com/puyvongheng"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Puyvong+Heng;Android+%26+Mobile+App+Developer;Open-Source+Enthusiast+%F0%9F%9A%80;Always+Learning+%26+Building" alt="Typing SVG" /> </a>
 
 <p align="center"> <strong>Building modern apps, exploring new tech, and turning ideas into code.</strong> </p>
-  <p>
 
-    <a href="https://t.me/puyvongheng">
-      <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-    </a>
-    <a href="https://puyvongheng.pebblyclef3.chatgpt.site/">
-      <img src="https://img.shields.io/badge/Portfolio-Website-10A37F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-    </a>
-  </p>
-  
+
 
 <!-- Profile Badges --> <p align="center"> <img src="https://komarev.com/ghpvc/?username=puyvongheng&label=Profile%20views&color=0e75b6&style=flat-square" alt="puyvongheng" /> <img src="https://img.shields.io/github/followers/puyvongheng?label=Followers&style=flat-square&color=58A6FF" alt="Followers" /> </p> </div>
 

@@ -12,7 +12,7 @@
       <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
     <a href="https://puyvongheng.pebblyclef3.chatgpt.site/">
-      <img src="https://img.shields.io/badge/Portfolio-Website-10A37F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
+      <img src="https://img.shields.io/badge/Portfolio-Website-10A37F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="contact" />
     </a>
   </p>
   

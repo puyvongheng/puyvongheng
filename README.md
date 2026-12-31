@@ -2,9 +2,7 @@
 
 <p align="center"> <strong>Building modern apps, exploring new tech, and turning ideas into code.</strong> </p>
   <p>
-    <a href="https://github.com/vongheng">
-      <img src="https://img.shields.io/badge/GitHub-vongheng-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
+
     <a href="https://t.me/puyvongheng">
       <img src="https://img.shields.io/badge/Telegram-@puyvongheng-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
